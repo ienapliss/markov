@@ -5,7 +5,7 @@
 # SPDX-License-Identifier: MIT
 # ============================================================================
 
-MA_VERSION="0.4.1"
+MA_VERSION="0.4.2"
 
 set -o pipefail
 [[ -v MA_DEVELOP ]] && set -u
@@ -8137,7 +8137,7 @@ _api_call_stream() {
 						_tools_status=1
 						(( start_time == 0 )) && start_time=$_now_us
 						ma_spinner_stop
-						[[ $_content_status -eq 1 ]] && { _process_content_batch; _content_status=2; }
+						[[ $_content_status -eq 1 ]] && { _close_content; _content_status=2; }
 						[[ $_reasoning_status -eq 1 ]] && { _close_reasoning; _reasoning_status=2; }
 					}
 					_batch_tools+=("$payload")
