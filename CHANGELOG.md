@@ -2,6 +2,11 @@
 
 All notable changes to this project will be listed here.
 
+## [0.4.2] - 2026-12-04
+
+### Fixed
+- **Openai chat/completion Stremaing**: Stop spinner from wiping out last printed line
+
 ## [0.4.1] - 2026-11-01
 
 ### Fixed
